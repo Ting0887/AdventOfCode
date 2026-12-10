@@ -15,7 +15,7 @@ public class day10_part1 {
     public static void main(String[] args) throws IOException {
         String inputFilePath = args.length > 0
                 ? args[0]
-                : "D:\\AdventOfCode\\2026\\testInput\\input_4.txt";
+                : "D:\\AdventOfCode\\2026\\testInput\\input_10.txt";
         List<List<String>> mazes = readMazes(inputFilePath);
         BigInteger product = BigInteger.ONE;
         for (int i = 0; i < mazes.size(); i++) {
