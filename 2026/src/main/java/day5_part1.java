@@ -11,7 +11,6 @@ public class day5_part1 {
         String filePath = "D:\\AdventOfCode\\2026\\testInput\\input_5.txt";
         Set<Long> res = new HashSet<>();
         List<String> buttons = parseInput(filePath);
-        System.out.println(buttons);
         res.add(0L);
         // first times
         for (String btn1 : buttons) {
@@ -29,7 +28,6 @@ public class day5_part1 {
                 } 
             }
         }
-        System.out.println(res);
         long ans = 0;
         for (long num : res) {
             ans += num;
