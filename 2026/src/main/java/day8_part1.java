@@ -8,7 +8,7 @@ public class day8_part1 {
         String filePath = "D:/AdventOfCode/2026/testInput/input_8.txt";
         List<String> data = parseInput(filePath);
         String seed = "";
-        long pwdStart = 0;
+        int pwdStart = 0;
         int pwdLength = 0;
         for (String s : data) {
             String part = s.split(":")[1].strip();
