@@ -5,7 +5,8 @@ import java.util.Scanner;
 
 public class day11_part1 {
     public static void main(String[] args) throws Exception {
-        List<String> data = parseInput("D:/AdventOfCode/2026/testInput/input_11.txt");
+        String filePath = "../../../testInput/input_11.txt";
+        List<String> data = parseInput(filePath);
         long initAcc = 2026;
         String num = "";
         for (String d : data) {
@@ -68,7 +69,7 @@ public class day11_part1 {
         List<String> data = new ArrayList<>();
         File file = new File(filePath);
         if (file.exists()) {
-            try (Scanner sc = new Scanner(file)) {
+            try (Scanner sc = new Scanner(file.getAbsoluteFile())) {
                 while (sc.hasNextLine()) {
                     String line = sc.nextLine();
                     if (!line.isEmpty()) data.add(line);
